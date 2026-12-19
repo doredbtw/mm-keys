@@ -8,3 +8,24 @@
     }
   ]
 }
+{
+  "keys": [
+    {
+      "hash": "7adfbdf10a8aea66d5b5cbafbc73b1d743a356573b02465f628f6b5d90a2bd3c",
+      "expires": "",
+      "device": "",
+      "note": "себе"
+    }
+  ]
+}
+
+{
+  "keys": [
+    {
+      "hash": "69a1b8a48fa33499926470b823e3384ea96eeda0253719f75bf97c44aaaf5033",
+      "expires": "",
+      "device": "",
+      "note": "кирил"
+    }
+  ]
+}
