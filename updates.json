@@ -1,13 +1,13 @@
 {
   "latest": 6,
-  "minimum": 6,
+  "minimum": 5,
   "download": "https://github.com/doredbtw/mm-keys/releases/latest/download/MetroMacro.apk",
   "notice": "",
   "changelog": [
     {
-      "version": "1.5",
+      "version": "1.6",
       "code": 6,
-      "date": "2026-12-21",
+      "date": "2026-12-25",
       "notes": [
         "Роли в чате: администратор, модератор, VIP (значки, цвета, преимущества)",
         "Модераторы: удаление сообщений, заглушка пользователей, модерация идей и маркета",
