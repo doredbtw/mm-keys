@@ -1,12 +1,12 @@
 {
-  "latest": 9,
+  "latest": 8,
   "minimum": 4,
   "download": "https://github.com/doredbtw/mm-keys/releases/latest/download/MetroMacro.apk",
   "notice": "После обновления нужен новый ключ: напишите администратору",
   "changelog": [
     {
-      "version": "1.8",
-      "code": 8,
+      "version": "1.6",
+      "code": 7,
       "date": "2026-12-27",
       "notes": [
         "Реферальная программа: дни за приглашённых",
